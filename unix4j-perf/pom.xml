@@ -3,7 +3,7 @@
 	<modelVersion>4.0.0</modelVersion>
 
 	<parent>
-		<groupId>org.unix4j</groupId>
+		<groupId>com.github.stefanofornari</groupId>
 		<artifactId>unix4j</artifactId>
 		<version>0.7-SNAPSHOT</version>
 	</parent>
@@ -12,13 +12,13 @@
 
 	<dependencies>
 		<dependency>
-			<groupId>org.unix4j</groupId>
+			<groupId>com.github.stefanofornari</groupId>
 			<artifactId>unix4j-base</artifactId>
 			<version>${project.version}</version>
 			<scope>test</scope>
 		</dependency>
 		<dependency>
-			<groupId>org.unix4j</groupId>
+			<groupId>com.github.stefanofornari</groupId>
 			<artifactId>unix4j-command</artifactId>
 			<version>${project.version}</version>
 			<scope>test</scope>
