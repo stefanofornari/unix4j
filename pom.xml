@@ -10,7 +10,7 @@
 
     <groupId>com.github.stefanofornari</groupId>
     <artifactId>unix4j</artifactId>
-    <version>0.0.7-SNAPSHOT</version>
+    <version>0.7-SNAPSHOT</version>
     <packaging>pom</packaging>
     <url>http://www.unix4j.org</url>
 
@@ -93,6 +93,11 @@
             </plugins>
         </pluginManagement>
         <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-enforcer-plugin</artifactId>
+                <version>3.4.1</version>
+            </plugin>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
